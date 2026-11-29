@@ -11,3 +11,9 @@
    checksumMd5 をローカルの md5 と照合
 5. https://wakabafarm.com/?preview_theme_id=<新ID> と /collections/all をPC・スマホでスクリーンショット確認
 6. プレビューURLを報告
+
+## 実施結果（2026-11-29）
+- F案テーマ作成済み：ID 196568383856（未公開）。プレビュー https://wakabafarm.com/?preview_theme_id=196568383856
+- メニュー old-shop-cats 作成済み（gid://shopify/Menu/324547871088）
+- 全ファイルの checksum 一致を確認。見出し文字色（白）と「写真準備中」枠を追加修正。
+- 公開（正式版化）はAPIでは不可（"Only agent-created themes can be published here"）。管理画面の「オンラインストア → テーマ」から公開する。

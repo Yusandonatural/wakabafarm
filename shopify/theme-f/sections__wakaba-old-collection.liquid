@@ -13,6 +13,8 @@
   .wkc__cats a[aria-current="page"]{background:#163729;border-color:#163729;color:#fff}
   .wkc__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4em 30px;margin:0;padding:0;list-style:none}
   .wkc__img{display:block;aspect-ratio:1;overflow:hidden;background:#f6f6f6;margin-bottom:.8em}
+  .wkc__img:empty,.wkc__img{display:block!important}
+  .wkc__noimg{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#EEF3E2;color:#4F7A22;font-size:14px;letter-spacing:.1em}
   .wkc__img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
   .wkc__item:hover .wkc__img img{transform:scale(1.03)}
   .wkc__name{display:block;padding:6px .4em;border:1px solid #82BC3F;text-align:center;font-size:16px;font-weight:500;line-height:1.5}
@@ -50,7 +52,7 @@
         assign summary = summary | strip | truncate: section.settings.length
       -%}
       <li class="wkc__item">
-        <a class="wkc__img" href="{{ p.url }}">{%- if p.featured_media -%}{{ p.featured_media | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300,450,600', sizes: '(min-width: 990px) 360px, 50vw', alt: p.title }}{%- endif -%}</a>
+        <a class="wkc__img" href="{{ p.url }}">{%- if p.featured_media -%}{{ p.featured_media | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300,450,600', sizes: '(min-width: 990px) 360px, 50vw', alt: p.title }}{%- else -%}<span class="wkc__noimg">写真準備中</span>{%- endif -%}</a>
         <a class="wkc__name" href="{{ p.url }}">{{ p.title }}</a>
         <p class="wkc__price">{{ p.price_min | money_without_trailing_zeros }}{% if p.price_varies %}〜{% endif %}<small>税込</small>{% unless p.available %}<span class="wkc__soldout">売り切れ</span>{% endunless %}</p>
         {%- if summary != blank -%}<p class="wkc__text">{{ summary }}</p>{%- endif -%}
