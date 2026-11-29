@@ -17,3 +17,4 @@
 - メニュー old-shop-cats 作成済み（gid://shopify/Menu/324547871088）
 - 全ファイルの checksum 一致を確認。見出し文字色（白）と「写真準備中」枠を追加修正。
 - 公開（正式版化）はAPIでは不可（"Only agent-created themes can be published here"）。管理画面の「オンラインストア → テーマ」から公開する。
+- 2026-11-29 F案は管理画面で公開済み。トップに商品一覧（8商品・説明文・「商品をすべて見る」ボタン）を追加し、theme_bash→theme_commit→theme_publishで本番反映。
